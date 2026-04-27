@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Output directories
+xss_output/
+test_output*/
+
+# Test files
+test_urls.txt
+test_edge_*.txt
+
+# OS
+.DS_Store
+Thumbs.db
